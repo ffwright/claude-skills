@@ -1,0 +1,39 @@
+{
+  "env": {
+    "PYTEST_XDIST_AUTO_NUM_WORKERS": "4",
+    "VITEST_MAX_WORKERS": "4"
+  },
+  "permissions": {
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+      "Bash(sudo *)",
+      "Bash(git push --force)",
+      "Bash(git push --force *)",
+      "Bash(git push -f)",
+      "Bash(git push -f *)",
+      "Bash(git push * --force)",
+      "Bash(git push * --force *)",
+      "Bash(git push * -f)",
+      "Bash(git push * -f *)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean -fd*)",
+      "Bash(docker system prune *)",
+      "Bash(docker volume prune *)",
+      "Read(//**/.env)",
+      "Edit(//**/.env)",
+      "Read(//**/.env.local)",
+      "Edit(//**/.env.local)",
+      "Read(//**/credentials.json)",
+      "Edit(//**/credentials.json)",
+      "Read(//**/id_rsa)",
+      "Edit(//**/id_rsa)",
+      "Read(//**/id_ed25519)",
+      "Edit(//**/id_ed25519)"
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.local/bin/claude-statusline"
+  }
+}

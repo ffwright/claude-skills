@@ -1,0 +1,10 @@
+{
+  "name": "marketplace-kit",
+  "version": "1.0.0",
+  "description": "Start a private plugin marketplace for a team, from a template with checks, a guide skill and contribution rules.",
+  "author": {
+    "name": "Ffinlo Wright"
+  },
+  "repository": "https://github.com/ffwright/claude-skills",
+  "license": "MIT"
+}

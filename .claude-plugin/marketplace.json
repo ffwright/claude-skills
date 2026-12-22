@@ -1,0 +1,34 @@
+{
+  "name": "ffwright",
+  "owner": {
+    "name": "Ffinlo Wright"
+  },
+  "description": "Claude Code plugins for shipping with agents: review, working practice, setup, evals, and a kit for starting a team marketplace.",
+  "plugins": [
+    {
+      "name": "review",
+      "source": "./plugins/review",
+      "description": "Review your own branch on three axes before a teammate does, then turn what they still find into checks and rules."
+    },
+    {
+      "name": "ways",
+      "source": "./plugins/ways",
+      "description": "Working practice for shipping with agents: ways-of-working, model-sizing and t3-code (parallel threads in T3 Code)."
+    },
+    {
+      "name": "setup",
+      "source": "./plugins/setup",
+      "description": "Set up a machine for parallel agents (parallel-setup) and a private tracker for work across repos (home-repo)."
+    },
+    {
+      "name": "evals",
+      "source": "./plugins/evals",
+      "description": "A gate for prompt and model changes: cases, code checks, a calibrated judge, a paired baseline and a spend cap."
+    },
+    {
+      "name": "marketplace-kit",
+      "source": "./plugins/marketplace-kit",
+      "description": "Start a private plugin marketplace for a team, from a template with checks, a guide skill and contribution rules."
+    }
+  ]
+}

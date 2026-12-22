@@ -1,0 +1,10 @@
+{
+  "name": "review",
+  "version": "1.0.0",
+  "description": "Review your own branch on three axes before a teammate does, then turn what they still find into checks and rules.",
+  "author": {
+    "name": "Ffinlo Wright"
+  },
+  "repository": "https://github.com/ffwright/claude-skills",
+  "license": "MIT"
+}

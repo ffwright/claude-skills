@@ -1,0 +1,10 @@
+{
+  "name": "evals",
+  "version": "1.0.0",
+  "description": "A gate for prompt and model changes: cases, code checks, a calibrated judge, a paired baseline and a spend cap.",
+  "author": {
+    "name": "Ffinlo Wright"
+  },
+  "repository": "https://github.com/ffwright/claude-skills",
+  "license": "MIT"
+}

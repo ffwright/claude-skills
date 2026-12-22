@@ -1,0 +1,12 @@
+{
+  "name": "your-marketplace",
+  "owner": { "name": "Your team" },
+  "description": "Your team's Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "guide",
+      "source": "./plugins/guide",
+      "description": "What these plugins are, who each is for, and how to get or change one."
+    }
+  ]
+}

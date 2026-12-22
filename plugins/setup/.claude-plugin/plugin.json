@@ -1,0 +1,10 @@
+{
+  "name": "setup",
+  "version": "1.0.0",
+  "description": "Set up a machine for parallel agents (parallel-setup) and a private tracker for work across repos (home-repo).",
+  "author": {
+    "name": "Ffinlo Wright"
+  },
+  "repository": "https://github.com/ffwright/claude-skills",
+  "license": "MIT"
+}

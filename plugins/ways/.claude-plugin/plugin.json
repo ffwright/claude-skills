@@ -1,0 +1,10 @@
+{
+  "name": "ways",
+  "version": "1.0.0",
+  "description": "Working practice for shipping with agents: ways-of-working, model-sizing and t3-code (parallel threads in T3 Code).",
+  "author": {
+    "name": "Ffinlo Wright"
+  },
+  "repository": "https://github.com/ffwright/claude-skills",
+  "license": "MIT"
+}
