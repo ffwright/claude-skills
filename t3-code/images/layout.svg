@@ -19,7 +19,7 @@
   <!-- top row: you, control, control file -->
   <rect class="you" x="32" y="36" width="220" height="72" rx="8"/>
   <text class="w b" x="52" y="67">You</text>
-  <text class="w" x="52" y="90" font-size="14">Decide, and say yes by name</text>
+  <text class="w" x="52" y="90" font-size="14">Decide; say yes by name</text>
 
   <rect class="card" x="370" y="36" width="220" height="72" rx="8"/>
   <text class="t b" x="390" y="67">Control</text>
