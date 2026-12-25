@@ -1,0 +1,30 @@
+{
+  "title": "Seedswap",
+  "updated": "Tuesday 08:15",
+  "summary": "A quiet night. Search finished its filters. Nothing went live.",
+  "waiting": [
+    {
+      "question": "Add the expires_on column to swaps today?",
+      "recommendation": "Yes, after 10:00. The old version still runs with the new column.",
+      "holds_up": "Swaps: expiry after 30 days"
+    },
+    {
+      "question": "Pay for an address lookup service?",
+      "recommendation": "No. The free postcode list covers it.",
+      "holds_up": "Search: distance filter"
+    }
+  ],
+  "usage": [
+    { "name": "Provider A, week", "used_percent": 72, "resets": "Thursday 18:00" },
+    { "name": "Provider B, week", "used_percent": 31, "resets": "Sunday 09:00" }
+  ],
+  "machine": { "load": 6.2, "cores": 10, "disk_free_gb": 84 },
+  "release_turn": "Free. Swaps is next, once its question is answered.",
+  "groups": [
+    { "name": "1 Swaps", "state": "waiting", "now": "Database change ready", "next": "Release it, then start expiry" },
+    { "name": "2 Search", "state": "working", "now": "Filters in review", "next": "Distance filter" },
+    { "name": "3 Phone app", "state": "working", "now": "Resumed at 05:00 after a usage limit", "next": "Photo upload" },
+    { "name": "Reviews", "state": "working", "now": "Reading the search filters", "next": "Nothing queued" },
+    { "name": "Control", "state": "quiet", "now": "Checks every 45 minutes", "next": "Give Swaps the release turn" }
+  ]
+}

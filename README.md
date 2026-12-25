@@ -7,6 +7,9 @@ I wrote most of the engineering plugins in a private marketplace at work. The pl
 rewritten for this repo: the method is the same, and the company's code, rules and data are left out.
 [What worked](docs/what-worked.md) says what I kept, and what failed first.
 
+[How I use T3 Code](t3-code/README.md) is a guide to running many agent threads at once: setting up a machine, organising the
+threads, and one control thread that watches the rest, with templates to copy.
+
 ## Plugins
 
 ```bash

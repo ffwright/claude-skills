@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" role="img" aria-labelledby="t d">
+  <title id="t">How the threads fit together</title>
+  <desc id="d">You answer control and the leads. Control edits one control file and the leads read it. Each lead starts workers in their own worktrees, and a fresh reviewer checks the work before it merges.</desc>
+  <style>
+    .bg{fill:#f6f7f4}.card{fill:#fff;stroke:#c3cbc5}.you{fill:#1f4d3a}.file{fill:#fff6df;stroke:#c99a3a}
+    .rev{fill:#e8f0fb;stroke:#6f93c4}.t{fill:#1c2420}.m{fill:#59645e;font-size:14px}.b{font-weight:600}.w{fill:#fff}
+    .l{fill:none;stroke:#6b776f;stroke-width:1.75}.r{stroke:#b07f1f;stroke-dasharray:5 5}.a{fill:#6b776f}.ra{fill:#b07f1f}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#141816}.card{fill:#1d2320;stroke:#46524b}.you{fill:#2f6f53}.file{fill:#33290f;stroke:#b8892f}
+      .rev{fill:#1b2838;stroke:#5a7eae}.t{fill:#ecf0ed}.m{fill:#a9b5ae}.l{stroke:#8f9c95}.r{stroke:#d9a441}.a{fill:#8f9c95}.ra{fill:#d9a441}
+    }
+  </style>
+  <defs>
+    <marker id="h" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="a" d="M0 0L8 4L0 8z"/></marker>
+    <marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="ra" d="M0 0L8 4L0 8z"/></marker>
+  </defs>
+  <rect class="bg" width="960" height="560" rx="12"/>
+
+  <!-- top row: you, control, control file -->
+  <rect class="you" x="32" y="36" width="220" height="72" rx="8"/>
+  <text class="w b" x="52" y="67">You</text>
+  <text class="w" x="52" y="90" font-size="14">Decide, and say yes by name</text>
+
+  <rect class="card" x="370" y="36" width="220" height="72" rx="8"/>
+  <text class="t b" x="390" y="67">Control</text>
+  <text class="m" x="390" y="90">Watches, writes no code</text>
+
+  <rect class="file" x="708" y="36" width="220" height="72" rx="8"/>
+  <text class="t b" x="728" y="67">Control file</text>
+  <text class="m" x="728" y="90">Rules now, then a log</text>
+
+  <path class="l" d="M252 72H362" marker-end="url(#h)"/>
+  <text class="m" x="307" y="62" text-anchor="middle">answers</text>
+  <path class="l" d="M590 72H700" marker-end="url(#h)"/>
+  <text class="m" x="645" y="62" text-anchor="middle">edits</text>
+
+  <!-- you to leads -->
+  <path class="l" d="M142 108V204" marker-end="url(#h)"/>
+  <text class="m" x="154" y="146">goals</text>
+
+  <!-- leads read the file -->
+  <path class="l r" d="M818 108V164H182V204" marker-end="url(#g)"/>
+  <path class="l r" d="M480 164V204" marker-end="url(#g)"/>
+  <path class="l r" d="M818 164V204" marker-end="url(#g)"/>
+  <text class="m" x="806" y="146" text-anchor="end">every thread reads it</text>
+
+  <!-- leads -->
+  <rect class="card" x="32" y="212" width="220" height="72" rx="8"/>
+  <text class="t b" x="52" y="243">1 Swaps (lead)</text>
+  <text class="m" x="52" y="266">Holds the plan</text>
+  <rect class="card" x="370" y="212" width="220" height="72" rx="8"/>
+  <text class="t b" x="390" y="243">2 Search (lead)</text>
+  <text class="m" x="390" y="266">Holds the plan</text>
+  <rect class="card" x="708" y="212" width="220" height="72" rx="8"/>
+  <text class="t b" x="728" y="243">3 Phone app (lead)</text>
+  <text class="m" x="728" y="266">Holds the plan</text>
+
+  <!-- workers -->
+  <path class="l" d="M142 284V332" marker-end="url(#h)"/>
+  <text class="m" x="154" y="313">brief</text>
+  <path class="l" d="M480 284V332" marker-end="url(#h)"/>
+  <path class="l" d="M818 284V332" marker-end="url(#h)"/>
+  <rect class="card" x="32" y="340" width="220" height="72" rx="8"/>
+  <text class="t b" x="52" y="371">Workers</text>
+  <text class="m" x="52" y="394">One worktree each</text>
+  <rect class="card" x="370" y="340" width="220" height="72" rx="8"/>
+  <text class="t b" x="390" y="371">Workers</text>
+  <text class="m" x="390" y="394">One worktree each</text>
+  <rect class="card" x="708" y="340" width="220" height="72" rx="8"/>
+  <text class="t b" x="728" y="371">Workers</text>
+  <text class="m" x="728" y="394">One worktree each</text>
+
+  <!-- reviewers -->
+  <path class="l" d="M142 412V452" marker-end="url(#h)"/>
+  <text class="m" x="154" y="437">diff</text>
+  <path class="l" d="M480 412V452" marker-end="url(#h)"/>
+  <path class="l" d="M818 412V452" marker-end="url(#h)"/>
+  <rect class="rev" x="32" y="460" width="896" height="68" rx="8"/>
+  <text class="t b" x="52" y="490">Reviewers</text>
+  <text class="m" x="52" y="512">A fresh thread each time, given the brief and the diff. The verdict goes back to the lead.</text>
+</svg>
