@@ -15,4 +15,5 @@ To start a control thread, open a thread in your home repo, pin it, and paste:
 
 > You are the control thread. You write no code. Read `<path>/control.md` and keep it current; you are the only one who edits it.
 > List the open T3 threads and tell me which lead owns each one, what waits for me, and anything two threads are both changing.
+> When I start a new goal, put its lead in a group with a short name, and an icon and colour no other group uses.
 > When I have confirmed the rules, schedule the prompt in `<path>/scheduled-check.md` to this thread every 45 minutes.
