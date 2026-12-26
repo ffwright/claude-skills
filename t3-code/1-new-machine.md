@@ -17,12 +17,22 @@ macOS first. [Windows](#windows) is near the end.
 
 ## Install and sign in
 
+I use the nightly build in a browser tab, and not the desktop app. New features arrive sooner, and I find it nicer to use. New
+bugs can arrive sooner too.
+
 ```bash
-brew install --cask t3-code
 brew install git jq
+curl -fsSL https://t3.codes/install.sh | T3CODE_CHANNEL=nightly sh
+t3
 ```
 
-Open the app. Its Welcome page installs Claude Code if it is missing and starts the sign-in, which happens in your browser.
+`t3` starts the server and opens it in your browser. Closing the tab stops nothing. Stopping `t3` in the terminal stops every
+agent. If you already have the normal release, `t3 update --channel nightly` switches it.
+
+For fewer surprises, use the normal release: leave out `T3CODE_CHANNEL=nightly`, or install the desktop app with
+`brew install --cask t3-code`. The app and the browser version can't both run a server on the same data, so pick one.
+
+The Welcome page installs Claude Code if it is missing and starts the sign-in, which happens in your browser.
 You can use other agents too. [T3 Code's install page](https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md)
 lists them, along with Linux and Intel Macs.
 
@@ -119,7 +129,7 @@ docker builder prune      # build cache only, and it asks first
 ## Phone and other computers
 
 Turn on **T3 Connect** in **Settings → Sharing & access** and sign in with the same account on each device. The computer
-running the agents has to stay awake. To keep agents going with the app closed, use the
+running the agents has to stay awake. To keep agents going with the app or terminal closed, use the
 [background service](https://github.com/pingdotgg/t3code/blob/main/docs/user/background-service.md).
 
 By default, any device signed in to that account can connect. Turn on **Require approval for new devices**.
