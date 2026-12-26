@@ -151,8 +151,7 @@ A **flow** is a path through the skills. One **main flow** runs idea → shipped
   worktree**, not in `but`.
 - **`/blog-it-notes`** — capture a session note worth remembering.
 - **`/dataviz`** — read before writing *any* chart code.
-- Infra plays: `/vpn-bridged-deploy` (VPN partitions the build),
-  `/mirror-base-images` (registry rate limits), `/update-config` (settings.json,
+- Infra plays: `/mirror-base-images` (registry rate limits), `/update-config` (settings.json,
   hooks — note: direct edits to `.claude/settings.json` are classifier-blocked;
   render with jq and hand over a `!` cp block).
 
