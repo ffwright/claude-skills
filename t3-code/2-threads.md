@@ -24,6 +24,16 @@ Reviews
   included. The number is only part of the name, and it doesn't sort the list.
 - **Keep it to about six.** I stop reading a longer list.
 - **Keep support work out of the feature groups.** Reviews and control serve all of them.
+- **Give each group its own icon and colour.** I can find a group by its colour before I have read its name. Pick an icon that
+  suggests the goal, such as a magnifying glass for search, and don't use a colour twice.
+
+You can set groups up in two ways:
+
+- **Let an agent do it.** This is what I mostly do. When I start a new goal, my control thread makes the group, names it and picks
+  an icon and a colour that no other group has. It does this well without being told which to use. Any thread can do the same
+  if you ask it.
+- **Do it yourself.** Choose **Add to group…** in a thread's menu in the sidebar and type a name. Then choose **Edit group** in the
+  group's **⋯** menu to change its name and icon.
 
 ## One lead each
 
@@ -67,5 +77,6 @@ After that, whatever is left in the list needs somebody.
 
 Paste this into any thread:
 
-> List my open T3 threads across all projects. Propose up to six groups by goal, in priority order, with one lead each. Show
-> me which threads fold into which lead, and which can be settled. Change nothing until I say yes.
+> List my open T3 threads across all projects. Propose up to six groups by goal, in priority order, with one lead each, and a
+> different icon and colour for each group. Show me which threads fold into which lead, and which can be settled. Change nothing
+> until I say yes.
