@@ -55,7 +55,7 @@ editable) rather than via the plugin marketplace — and don't run its
 | `handoff` / `zoom-out` / `edit-article` | Session handoffs, altitude checks, prose editing. |
 | `jira-triage` | Label-based triage state machine on a Jira board. |
 | `git-guardrails-claude-code` | Hooks that block destructive git commands. |
-| `vpn-bridged-deploy` / `mirror-base-images` | Infra plays for split-network environments (build off-VPN, push on-VPN; mirror base images past registry rate limits). |
+| `mirror-base-images` | Copy a Docker base image to a private registry, to get past pull limits or a blocked registry. |
 
 ## Attic
 
